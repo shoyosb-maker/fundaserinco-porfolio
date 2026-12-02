@@ -12,7 +12,7 @@ dependencias ni proceso de compilación.
 | `servicios/` | Siete fichas técnicas de servicio (civil, seguridad, telecom, energía, software, integrales, deportivas) |
 | `planes/` | Los cuatro planes de TI: índice, detalle de cada plan y cotizador |
 | `fundacion/` | Perfil institucional: historia y reformas, identidad legal, objeto social, gobierno, misión y visión |
-| `hmi/` | Modelo HMI: consola operativa de demostración, cinco capas, reestructuración por línea y caso real anonimizado |
+| `hmi/` | Modelo HMI: consola operativa de demostración, cinco capas, reestructuración por línea y caso real anonimizado con su demo publicada (`modelo-cctv-fundaserinco/demo/#colombia`) |
 | `css/` | Hojas de estilo, con tipografías autoalojadas |
 | `js/` | Motor de navegación, escenas, filtros, fichas, estimadores y consola HMI |
 | `assets/` | Imágenes, videos, tipografías y recursos de marca |
