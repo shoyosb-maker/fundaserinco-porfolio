@@ -1052,6 +1052,41 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:none}
   gap:12px;margin-top:clamp(22px,3vh,34px);
 }
 
+/* ---------- 13b. MODELO HMI · FRANJA TRANSVERSAL ---------- */
+.hmi-strip{
+  position:relative;
+  margin-top:14px;
+  display:flex;flex-wrap:wrap;align-items:flex-start;
+  gap:12px 20px;
+  padding:clamp(14px,1.5vw,20px);
+  background:linear-gradient(120deg,rgba(54,226,242,.07),rgba(8,13,24,.6) 62%);
+  border:1px solid rgba(54,226,242,.22);
+  border-radius:var(--radius-sm);
+  overflow:hidden;
+}
+.hmi-strip::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,var(--cyan),rgba(54,226,242,0));
+}
+.hmi-strip-tag{
+  flex:none;display:inline-flex;align-items:center;gap:7px;padding-top:3px;
+  font-family:var(--mono);font-size:.6875rem;letter-spacing:.18em;
+  text-transform:uppercase;color:var(--cyan-2);
+}
+.hmi-strip-tag::before{
+  content:"";width:6px;height:6px;border-radius:50%;
+  background:var(--cyan);box-shadow:0 0 10px rgba(54,226,242,.85);
+}
+.hmi-strip-body{flex:1 1 340px;min-width:0}
+.hmi-strip-body h3{
+  font-size:clamp(.93rem,1.05vw,1rem);color:#fff;
+  margin:0 0 5px;letter-spacing:-.01em;
+}
+.hmi-strip-body p{font-size:.82rem;color:var(--muted);line-height:1.6;margin:0;max-width:96ch}
+.hmi-strip-body p strong{color:var(--cyan-2);font-weight:600}
+.hmi-strip .chips{margin-top:9px}
+.hmi-strip .eco-more{margin:0 0 0 auto;align-self:center}
+
 /* ---------- 14. PORTAFOLIO ---------- */
 .pf-filters{
   display:flex;flex-direction:column;gap:10px;
@@ -1587,6 +1622,9 @@ footer{
   .process{grid-template-columns:1fr}
   .pf-grid{grid-template-columns:1fr}
   .verifs{grid-template-columns:1fr}
+  .hmi-strip{flex-direction:column;gap:9px}
+  .hmi-strip-body{flex:1 1 auto}
+  .hmi-strip .eco-more{margin-left:0;align-self:flex-start}
   .eco-meta{grid-template-columns:1fr}
   .scale-row{grid-template-columns:1fr}
   .eco-orbit{width:min(88%,300px)}
