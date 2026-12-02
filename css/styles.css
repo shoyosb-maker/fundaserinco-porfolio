@@ -512,6 +512,7 @@ html.seq-locked{overscroll-behavior:none;touch-action:none}
   display:flex;flex-direction:column;
   transition:opacity .6s ease,transform .6s var(--ease),visibility .6s;
 }
+.sec-body .mod-grid + .mod-grid{margin-top:14px}
 .has-cover.is-armed:not(.is-cards) .sec-body{
   opacity:0;visibility:hidden;transform:translateY(30px);
 }
@@ -1020,6 +1021,8 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:none}
   display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
   gap:12px;
 }
+/* franja de datos institucionales que precede a los hitos */
+.chips + .process{margin-top:clamp(16px,2.4vh,24px)}
 .step{
   position:relative;
   border:1px solid var(--line);

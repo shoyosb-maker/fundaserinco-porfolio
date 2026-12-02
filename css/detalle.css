@@ -103,29 +103,6 @@ body.detalle{overflow-x:hidden}
 }
 .norm-card p{font-size:.79rem;color:var(--muted);line-height:1.55}
 
-/* fases */
-.phases{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.phase{
-  position:relative;
-  border:1px solid var(--line);border-radius:var(--radius-sm);
-  background:rgba(7,12,22,.86);
-  padding:15px 15px 16px;
-}
-.phase::before{
-  content:"";position:absolute;left:0;top:14px;bottom:14px;width:2px;
-  background:linear-gradient(180deg,var(--cyan),rgba(54,226,242,0));
-  border-radius:2px;
-}
-.phase span{
-  display:block;font-family:var(--mono);font-size:.6875rem;
-  letter-spacing:.16em;color:var(--muted-2);margin-bottom:6px;
-}
-.phase b{display:block;font-size:.85rem;color:#fff;font-weight:600}
-.phase em{
-  display:block;font-style:normal;font-family:var(--mono);
-  font-size:.6875rem;color:var(--cyan-2);margin-top:7px;
-}
-
 /* cierre */
 .det-cta{
   display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
@@ -225,21 +202,6 @@ main h2{scroll-margin-top:86px}
 }
 .toc-list a:hover{background:rgba(112,176,224,.09);color:#fff}
 .toc-list a.is-current{color:#fff;background:rgba(54,226,242,.12)}
-
-/* fases animadas */
-.phases.is-drawn .phase{animation:phaseIn .55s var(--ease) both}
-.phases.is-drawn .phase:nth-child(2){animation-delay:.08s}
-.phases.is-drawn .phase:nth-child(3){animation-delay:.16s}
-.phases.is-drawn .phase:nth-child(4){animation-delay:.24s}
-.phases.is-drawn .phase:nth-child(5){animation-delay:.32s}
-.phases.is-drawn .phase::before{animation:phaseBar .6s ease .18s both}
-@keyframes phaseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-@keyframes phaseBar{from{transform:scaleY(0)}to{transform:scaleY(1)}}
-.phase::before{transform-origin:50% 0}
-@media (prefers-reduced-motion:reduce){
-  .phases.is-drawn .phase{animation:none}
-  .phases.is-drawn .phase::before{animation:none}
-}
 
 /* pestañas de niveles */
 .svc-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
@@ -403,7 +365,6 @@ main h2{scroll-margin-top:86px}
 /* ---------- responsive ---------- */
 @media (max-width:1024px){
   .det-grid.c3{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .phases{grid-template-columns:repeat(2,minmax(0,1fr))}
   .det-cta{grid-template-columns:1fr}
   .det-cta-actions{justify-content:flex-start}
 }
@@ -412,7 +373,8 @@ main h2{scroll-margin-top:86px}
   .det-facts{grid-template-columns:1fr}
   .det-grid.c2,.det-grid.c3{grid-template-columns:1fr}
   .det-list.two{grid-template-columns:1fr}
-  .phases{grid-template-columns:1fr}
   .det-hero{padding-top:58px}
   .det-sec{padding:38px 0}
 }
+/* acciones dentro de un bloque: separaci?n con lo que sigue */
+.blk .scene-actions{margin:6px 0 22px}

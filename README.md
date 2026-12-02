@@ -8,12 +8,15 @@ dependencias ni proceso de compilación.
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | Portafolio principal: 13 secciones tipo «deck», escenas en video y franja de aliados |
+| `index.html` | Portafolio principal: 14 secciones tipo «deck», escenas en video y franja de aliados |
 | `servicios/` | Siete fichas técnicas de servicio (civil, seguridad, telecom, energía, software, integrales, deportivas) |
 | `planes/` | Los cuatro planes de TI: índice, detalle de cada plan y cotizador |
+| `fundacion/` | Perfil institucional: historia y reformas, identidad legal, objeto social, gobierno, misión y visión |
+| `hmi/` | Modelo HMI: consola operativa de demostración, cinco capas, reestructuración por línea y caso real anonimizado |
 | `css/` | Hojas de estilo, con tipografías autoalojadas |
-| `js/` | Motor de navegación, escenas, filtros, fichas y estimadores |
+| `js/` | Motor de navegación, escenas, filtros, fichas, estimadores y consola HMI |
 | `assets/` | Imágenes, videos, tipografías y recursos de marca |
+| `tools/blender/` | Script del render isométrico de la sede (`build_hmi_campus.py`) |
 
 ## Ver el sitio en local
 

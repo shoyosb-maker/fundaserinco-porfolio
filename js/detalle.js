@@ -149,6 +149,28 @@
     window.addEventListener('hashchange', function () { setTimeout(revealAbove, 400); });
   }
 
+  /* ---------------- destino del ancla al cargar ----------------
+     Fuentes e imágenes tardías empujan el contenido, así que el salto inicial
+     puede dejar el destino bajo la cabecera. Se recalcula al terminar la carga,
+     salvo que el visitante ya haya desplazado la página. */
+
+  if (location.hash.length > 1) {
+    var anchor = document.getElementById(location.hash.slice(1));
+    if (anchor) {
+      var userScrolled = false;
+      ['wheel', 'touchstart', 'keydown'].forEach(function (type) {
+        window.addEventListener(type, function () { userScrolled = true; }, { passive: true, once: true });
+      });
+      window.addEventListener('load', function () {
+        [80, 700].forEach(function (delay) {
+          setTimeout(function () {
+            if (!userScrolled) anchor.scrollIntoView({ block: 'start' });
+          }, delay);
+        });
+      });
+    }
+  }
+
   /* ---------------- línea de fases ---------------- */
 
   var phases = document.querySelector('.phases');
